@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#ferramentas">Ferramentas</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="inicio">
+<div class="conteudo">
+    <div class="texto">
+        <h1>Guilherme Stecker</h1>
+        <p>Iniciante na área de TI, estudante de análise
+            e desenvolvimento de sistemas, técnico em Mecatrônica
+            pelo SENAI.
+        </p>
+    </div>
+
+    <div class="imagem">
+        <img src="assets/avatar (1).png" alt="Minha foto">
+    </div>
+</div>
+</section>
+
+<section id="sobre">
+    <div class="container">
+        <ul class="timeline">
+            <li>
+                <div class="timeline-content">
+                    <h3 class="date">23/01/2014</h3>
+                    <h2>Início Acadêmico na rede SESI</h2>
+                    <p>Início da minha trajetória acadêmica na rede SESI, em 2014. Foi nesse período que desenvolvi minha base educacional, adquiri disciplina nos estudos e comecei a construir o interesse por aprendizado contínuo.</p>
+                </div>
+            </li>
+             <li>
+                <div class="timeline-content">
+                    <h3 class="date">23/01/2023</h3>
+                    <h2>Início do Ensino Médio</h2>
+                    <p>Início do ensino médio, marcando uma nova etapa na minha formação. Nesse período, comecei a praticar esportes, especialmente o tênis de mesa, pelo qual desenvolvi grande interesse. Ao mesmo tempo, passei a me aproximar da área de tecnologia, despertando curiosidade pelo desenvolvimento de jogos.</p>
+                </div>
+            </li> 
+            <li>
+                <div class="timeline-content">
+                    <h3 class="date">23/01/2024</h3>
+                    <h2>Início do curso técnico no SENAI</h2>
+                    <p>Início do curso técnico em Mecatrônica pelo SENAI (integrado com o Ensino Médio no SESI), onde tive contato direto com atividades práticas da área. Nesse período, desenvolvi grande apreço pela mecânica e pela programação de microcontroladores, como o ESP32, além de participar da EXPOMAFE 2025, ampliando minha visão sobre o setor industrial e tecnológico.</p>
+                </div>
+            </li>
+             <li>
+                <div class="timeline-content">
+                    <h3 class="date">26/01/2026</h3>
+                    <h2>Início da Graduação no SENAI</h2>
+                    <p>Início da graduação em Análise e Desenvolvimento de Sistemas pelo SENAI, onde estou aprofundando meus conhecimentos em programação e desenvolvimento de software. Atualmente, sigo em constante evolução, buscando aprimorar minhas habilidades e me preparar para atuar na área de tecnologia.</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section id="ferramentas">
+<div class="sobre-conteudo">
+    <p>Ferramentas nas quais estou me aprimorando:</p>
+
+    <div class="icones">
+
+        <div class="skill">
+            <img src="assets/html-icon.png" alt="HTML" />
+            <p>HTML</p>
+            <div class="barra"><div class="progresso html"></div></div>
+        </div>
+
+        <div class="skill">
+            <img src="assets/css-icon.png" alt="CSS" />
+            <p>CSS</p>
+            <div class="barra"><div class="progresso css"></div></div>
+        </div>
+
+        <div class="skill">
+            <img src="assets/java-icon.webp" alt="Java" />
+            <p>Java</p>
+            <div class="barra"><div class="progresso java"></div></div>
+        </div>
+
+        <div class="skill">
+            <img src="assets/powerbi-icon.png" alt="Power BI" />
+            <p>Power BI</p>
+            <div class="barra"><div class="progresso powerbi"></div></div>
+        </div>
+
+        <div class="skill">
+            <img src="assets/c-icon.png" alt="C" />
+            <p>Linguagem C</p>
+            <div class="barra"><div class="progresso c"></div></div>
+        </div>
+
+        <div class="skill">
+            <img src="assets/c++_icon.png" alt="C++" />
+            <p>Linguagem C++</p>
+            <div class="barra"><div class="progresso cpp"></div></div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<section id="projetos">
+<h2>Aqui estão alguns dos meus projetos:</h2>
+<div class="projetos-container">
+    <div class="projeto-card">
+        <img src="assets/projeto1.png" alt="Projeto 1">
+        <p>Projeto de site feito com HTML e CSS.</p>
+    </div>
+
+    <div class="projeto-card">
+        <img src="assets/motora4988.png" alt="motor">
+        <p>Controle de motor de passo NEMA17 com o uso do driver A4988</p>
+    </div>
+
+    <div class="projeto-card">
+        <img src="assets/semaforo_esp.png" alt="semaforo">
+        <p>Semáforo simples com ESP-32 (linguagem C)</p>
+    </div>
+
+    <div class="projeto-card">
+        <img src="assets/display_esp.png" alt="display">
+        <p>Display de sete segmentos com ESP-32</p>
+    </div>
+</div>
+</section>
+
+<section id="contato">
+<div class="contato-box">
+    <h2>Entre em contato</h2>
+    <input type="text" id="assunto" placeholder="Assunto">
+    <textarea id="mensagem" placeholder="Mensagem"></textarea>
+    <button onclick="enviarWhatsApp()">Enviar</button>
+</div>
+</section>
+
+<script>
+function enviarWhatsApp() {
+    const numeroWhatsApp = "5515981335029";
+    const assunto = document.getElementById('assunto').value.trim();
+    const mensagem = document.getElementById('mensagem').value.trim();
+    if (!assunto && !mensagem) {
+        alert("Por favor, preencha pelo menos o assunto ou a mensagem.");
+        return;
+    }
+    let textoCompleto = "";
+    if (assunto) textoCompleto += `Assunto: ${assunto}\n`;
+    if (mensagem) textoCompleto += `Mensagem: ${mensagem}`;
+    const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(textoCompleto)}`;
+    window.open(urlWhatsApp, '_blank');
+}
+</script>
+</body>
+</html>
